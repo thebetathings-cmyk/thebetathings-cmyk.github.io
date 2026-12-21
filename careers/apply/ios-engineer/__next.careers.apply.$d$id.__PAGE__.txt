@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3iprubgz6aa65.js"
+3:I[66357,["$2"],"default"]
+4:I[9616,["$2"],"default"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+7:I[30023,["$2"],"default"]
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/38t33z8vih_6x.css","style"]
+9:X
+c:X
+c:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","section",null,{"className":"plain apply","children":[["$","p",null,{"className":"crumbs","children":[["$","a",null,{"href":"/careers/","children":"Careers"}]," ",["$","span",null,{"aria-hidden":"true","children":"/"}]," ",["$","a",null,{"href":"/careers/jobs/","children":"All roles"}]," ",["$","span",null,{"aria-hidden":"true","children":"/"}]," ","iOS engineer"]}],["$","div",null,{"className":"apply-grid","children":[["$","article",null,{"className":"apply-role","children":[["$","p",null,{"className":"apply-company","children":"The Selected Things"}],["$","h1",null,{"children":["iOS engineer",["$","span",null,{"className":"role-sample","children":"Sample"}]]}],["$","ul",null,{"className":"apply-facts","children":[["$","li",null,{"children":"Engineering"}],["$","li",null,{"children":"Remote"}],["$","li",null,{"children":"Full time"}]]}],["$","p",null,{"className":"role-summary","children":"Build the iPhone app that lets people discover, save and compare pieces wherever they are."}],["$","h2",null,{"children":"What you’ll do"}],["$","ul",null,{"className":"apply-list","children":[["$","li","Build features in Swift and SwiftUI for iOS 26 and later",{"children":"Build features in Swift and SwiftUI for iOS 26 and later"}],["$","li","Keep wishlists in step with the website",{"children":"Keep wishlists in step with the website"}],["$","li","Make the app fast, accessible and private by default",{"children":"Make the app fast, accessible and private by default"}]]}],["$","h2",null,{"children":"What you’ll bring"}],["$","ul",null,{"className":"apply-list","children":[["$","li","Experience shipping iOS apps",{"children":"Experience shipping iOS apps"}],["$","li","Good judgement about performance and accessibility",{"children":"Good judgement about performance and accessibility"}],["$","li","Interest in design and well-made things",{"children":"Interest in design and well-made things"}]]}],["$","h2",null,{"children":"How we hire"}],["$","ol",null,{"className":"apply-steps","children":[["$","li",null,{"children":"Apply"}],["$","li",null,{"children":"First conversation"}],["$","li",null,{"children":"Work sample"}],["$","li",null,{"children":"Meet the team"}]]}],[["$","h2",null,{"children":["More ","engineering"," roles"]}],["$","ul",null,{"className":"apply-others","children":[["$","li","android-engineer",{"children":"$L12"}],"$L13","$L14"]}]]]}],"$L15"]}]]}]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"ios-engineer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@10","v":"$c","s":"$9"},"c":"$Q11"}]]
+d:[["children",{"s":"apply","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"careers","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/38t33z8vih_6x.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3iprubgz6aa65.js","async":true}]],["$","html",null,{"lang":"en","className":"aNxKPG_variable hS52lq_variable AyFCpG_variable","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L7",null,{}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Apply: iOS engineer | The Things"}],["$","meta","1",{"name":"description","content":"Build the iPhone app that lets people discover, save and compare pieces wherever they are."}],["$","link","2",{"rel":"icon","href":"/assets/mark-black.svg","type":"image/svg+xml"}],["$","$L1e","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"4A1Mn-Tpv1ju6GuGJcg9Y"}
+21:"/_next/static/chunks/2aa8x2sbqxtsx.js"
+22:I[96725,["$2","$21"],"default"]
+23:I[97367,["$2"],"OutletBoundary"]
+12:["$","a",null,{"href":"/careers/apply/android-engineer/","children":[["$","strong",null,{"children":"Android engineer"}],["$","span",null,{"children":["The Selected Things"," · ","Full time"]}]]}]
+13:["$","li","web-engineer",{"children":["$","a",null,{"href":"/careers/apply/web-engineer/","children":[["$","strong",null,{"children":"Web engineer"}],["$","span",null,{"children":["The Things"," · ","Full time"]}]]}]}]
+14:["$","li","backend-engineer",{"children":["$","a",null,{"href":"/careers/apply/backend-engineer/","children":[["$","strong",null,{"children":"Backend engineer"}],["$","span",null,{"children":["The Selected Things"," · ","Full time"]}]]}]}]
+15:["$","$L22",null,{"role":{"id":"ios-engineer","title":"iOS engineer","team":"Engineering","company":"The Selected Things","place":"Remote","hours":"Full time","sample":true,"summary":"Build the iPhone app that lets people discover, save and compare pieces wherever they are.","work":["Build features in Swift and SwiftUI for iOS 26 and later","Keep wishlists in step with the website","Make the app fast, accessible and private by default"],"bring":["Experience shipping iOS apps","Good judgement about performance and accessibility","Interest in design and well-made things"]}}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/2aa8x2sbqxtsx.js","async":true}]
+17:["$","$L23",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+9:300
+24:null
+20:true
+9:C
+10:"$undefined"
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1f:"$undefined"
+18:"$undefined"
